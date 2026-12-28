@@ -83,15 +83,6 @@ Our team built a football analysis platform that turns match footage into tactic
   <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&amp;logo=postgresql&amp;logoColor=73DACA" alt="PostgreSQL" />
 </p>
 
-## Linux tooling
-
-I ported a [GPU diagnostic toolkit](https://github.com/SimphiweGithub/Nvidia-RTX-Mobile-210MHz-Fix) to Linux in C11. In a related [driver update tool](https://github.com/Panchovix/nvidia-linux-vbios-vix-loader), I changed how package hooks schedule work so events arriving during an update stay queued.
-
-<p>
-  <img src="https://img.shields.io/badge/C11-1a1b27?style=for-the-badge&amp;logo=c&amp;logoColor=7AA2F7" alt="C11" />
-  <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&amp;logo=python&amp;logoColor=BB9AF7" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-1a1b27?style=for-the-badge&amp;logo=linux&amp;logoColor=FF9E9D" alt="Linux" />
-</p>
 
 ## GitHub activity
 
