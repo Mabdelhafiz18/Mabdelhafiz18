@@ -6,7 +6,15 @@
 <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#cd7882"/><stop offset=".24" stop-color="#795779"/><stop offset="1" stop-color="#141f39"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff4cc"/><stop offset="1" stop-color="#ffad84"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="#ff9b74" stop-opacity=".6"/><stop offset="1" stop-color="#ff9b74" stop-opacity="0"/></radialGradient>
-</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+@keyframes fall {0% {opacity:0;transform:translate(0,0)} 4% {opacity:1} 14%,100% {opacity:0;transform:translate(-240px,92px)}}
+.meteor {animation:fall 9s ease-out infinite}
+@keyframes glimmer {from {opacity:.4} to {opacity:1}}
+circle[r="27"], circle[r="1.3"] {animation:glimmer 2.8s ease-in-out infinite alternate}
+circle:nth-child(3n) {animation-delay:-1.6s}
+}
+</style></defs>
 <rect width="1200" height="360" fill="url(#sky)"/>
 <circle cx="885" cy="143" r="277" fill="url(#glow)"/>
 <circle cx="539" cy="60" r="0.6" fill="#ffdaca" opacity=".75"/>
@@ -115,6 +123,8 @@
 <circle cx="475" cy="145" r="1.3" fill="#ffdaca" opacity=".75"/>
 <circle cx="742" cy="77" r="0.6" fill="#ffdaca" opacity=".75"/>
 <circle cx="695" cy="162" r="0.9" fill="#ffdaca" opacity=".75"/>
+<path class="meteor" opacity="0" fill="#fff3dd" d="M786 8l-99 36 -1 3Z"/>
+<path class="meteor" style="animation-delay:-4s" opacity="0" fill="#ffddbf" d="M1190 12l-75 27 -1 3Z"/>
 <circle cx="885" cy="143" r="92" fill="url(#sun)"/><circle cx="885" cy="143" r="102" fill="none" stroke="#ffd4ad" opacity=".3"/>
 <path d="M612 104l107 -3 16 -4 37 4L827 104Z" fill="#d88a92"/>
 <path d="M653 109h107" stroke="#e89a94" stroke-width="1"/>

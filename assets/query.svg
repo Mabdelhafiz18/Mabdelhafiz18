@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196">
+<title>SQL challenge</title>
+<defs><clipPath id="typing"><rect id="reveal" width="850" height="45"/></clipPath></defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+@keyframes type {from {width:0} to {width:824px}}
+#reveal {animation:type 3s steps(65,end) both}
+@keyframes blink {50% {opacity:0}}
+#cursor {animation:blink 1.2s steps(1) 3 3s}
+}
+</style>
+<rect width="880" height="196" rx="15" fill="#10162b"/>
+<path d="M0 48H880" stroke="#383654"/>
+<circle cx="26" cy="24" r="6" fill="#ff866b"/><circle cx="46" cy="24" r="6" fill="#ffcb87"/><circle cx="66" cy="24" r="6" fill="#94cbba"/>
+<g font-family="monospace" font-size="20" fill="#fff3de">
+<text x="440" y="30" font-size="16" text-anchor="middle" fill="#c8bdd7">mini-sql  /  challenge.sql</text>
+<text x="26" y="85"><tspan fill="#ff977b">CREATE TABLE</tspan> books (id <tspan fill="#9ed9cd">INT</tspan>, author_id <tspan fill="#9ed9cd">INT</tspan>);</text>
+<text x="26" y="117"><tspan fill="#ff977b">CREATE TABLE</tspan> authors (id <tspan fill="#9ed9cd">INT</tspan>);</text>
+<g transform="translate(26 133)" clip-path="url(#typing)">
+<text y="30" textLength="814" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff977b">SELECT</tspan> id <tspan fill="#ff977b">FROM</tspan> books <tspan fill="#ff977b">JOIN</tspan> authors <tspan fill="#ff977b">ON</tspan> books.author_id = authors.id;</text>
+<path id="cursor" fill="#ff977b" d="M818 12h3v23h-3z"/></g></g></svg>
