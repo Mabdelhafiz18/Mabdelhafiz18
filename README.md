@@ -10,6 +10,11 @@ I’m **Mohamed**, a computer science graduate from **Nile University** (Spring 
 
 ## Selected projects
 
+### [Bahya ↗](https://github.com/Ebaheya/bahya_website)
+Our team built a care platform where patients can complete assessments and care teams can review them. I worked on the authentication API, making refresh-token rotation atomic and using a PostgreSQL advisory lock so only one request can create the first administrator.
+
+`TypeScript`　`Express`　`Prisma`　`PostgreSQL`
+
 ### [Mini SQL Analyzer ↗](https://github.com/Mabdelhafiz18/mini-sql-analyzer)
 A SQL checker I built in Python. It catches ambiguous column names, invalid references and type mismatches before a query runs. The CLI prints an annotated syntax tree for humans or JSON diagnostics for other tools.
 
@@ -28,8 +33,6 @@ Our team built a football analysis platform that turns match footage into tactic
 ## Engineering work
 
 **Linux tooling**　I ported a [GPU diagnostic toolkit](https://github.com/SimphiweGithub/Nvidia-RTX-Mobile-210MHz-Fix) to Linux in C11. In a related [driver update tool](https://github.com/Panchovix/nvidia-linux-vbios-vix-loader), I changed how package hooks schedule work so events arriving during an update stay queued.
-
-**Backend concurrency**　For [Bahya](https://github.com/Ebaheya/bahya_website), I made refresh-token rotation atomic and used a PostgreSQL advisory lock to prevent simultaneous requests from creating multiple first administrators.
 
 ---
 
